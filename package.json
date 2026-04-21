@@ -1,0 +1,13 @@
+{
+  "name": "expense-budget-tracker",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix backend && npm install --prefix frontend",
+    "dev": "node ./node_modules/concurrently/dist/bin/concurrently.js \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "start": "node backend/index.js"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}

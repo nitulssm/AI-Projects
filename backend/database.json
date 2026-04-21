@@ -1,0 +1,54 @@
+{
+  "users": [
+    {
+      "id": 1776509694360,
+      "email": "nitulssmg@gmail.com",
+      "password": "$2a$10$Woi38/QKQ.p9JkiuzyrY8epdj83nDeQniB.Qn2lJRyODJ338sV4Te",
+      "name": "Nitul"
+    },
+    {
+      "id": 1776509782410,
+      "email": "nitul.gupta65@gmail.com",
+      "password": "$2a$10$6mDeAKB9gwRTAOpQ0yr5oebRBxjMsgYacTyssEeCB5yndwU3XOavG",
+      "name": "Akash"
+    },
+    {
+      "id": 1776510136068,
+      "email": "testuser@example.com",
+      "password": "$2a$10$qcPKbIKVhqgdyJ8b6ZjQD.PGHjRtb/ZjA7V.lxyojAdLVCmGbtf4O",
+      "name": "Test User"
+    }
+  ],
+  "expenses": [
+    {
+      "id": 1776509734762,
+      "userId": 1776509694360,
+      "description": "Badminton",
+      "amount": 2000,
+      "category": "Weekend",
+      "date": "2026-04-18",
+      "isRecurring": false,
+      "receiptUrl": null
+    },
+    {
+      "id": 1776510207863,
+      "userId": 1776509694360,
+      "description": "food",
+      "amount": 1000,
+      "category": "food",
+      "date": "2026-04-18",
+      "isRecurring": false,
+      "receiptUrl": null
+    }
+  ],
+  "budgets": [
+    {
+      "id": 1776509752356,
+      "userId": 1776509694360,
+      "category": "Weekend",
+      "limit_amount": 1000,
+      "period": "monthly",
+      "start_date": "2026-04-18"
+    }
+  ]
+}
